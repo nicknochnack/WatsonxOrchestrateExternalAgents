@@ -1,0 +1,5 @@
+langchain==1.2.12
+langchain-ibm==1.0.4
+langgraph==1.1.1
+python-dotenv==1.1.0
+colorama==0.4.6

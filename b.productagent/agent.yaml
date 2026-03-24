@@ -1,0 +1,9 @@
+spec_version: v1
+kind: agent
+name: productagent
+description: This agent is a product advisor agent for QBE insurance products. It has a vector database built in for searching through and learning about car, home, contents, landlord insurance and more. 
+style: react
+title: Product Advisor Agent
+deployment:
+  code_bundle:
+    entrypoint: product:get_agent
